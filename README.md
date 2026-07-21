@@ -82,4 +82,8 @@ DBeaver / Azure Data Studio / Workbench<br>
 
 
 ## 👤 Autor
-Santiago De la mora — Desarrollador de software junior curioso y en constante aprendizaje.
+Irvin Hazel Jimenez Orozco
+— Desarrollador de software junior en formación, curioso apasionado y en constante aprendizaje.
+
+Gmail:
+[Irvin Hazel Jimenez Orozco](hazjm768@gmail.com)
