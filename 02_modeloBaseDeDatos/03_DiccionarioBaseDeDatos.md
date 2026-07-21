@@ -94,7 +94,7 @@ Permite controlar la oferta educativa y la inscripción de los estudiantes
 | RN-03 | Una carrera puede tener muchas materias |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/Diagrama02.drawio.png)
 
 
 ## Ejercicio 2
@@ -173,7 +173,7 @@ El sistema administra:
 | RN-04 | No puede existir un paciente sin expediente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/Diagrama03.drawio.png)
 
 
 ## Ejercicio 3
@@ -267,7 +267,7 @@ por un profesor |
 | RN-04 | Todo curso debe estar asignado a un profesor |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/4.jpeg)
 
 
 ## Ejercicio 4
@@ -361,7 +361,7 @@ El sistema administra:
 | RN-05 | De cada inscripción se desea almacenar la fecha de inscripción y la calificación final |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/)
 
 
 ## Ejercicio 5
@@ -475,7 +475,7 @@ El sistema administra:
 | RN-09 | El detalle del pedido almacena cantidad vendida y precio de venta |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/4.jpeg)
 
 
 ## Ejercicio 6
@@ -620,7 +620,7 @@ El sistema administra:
 | - | Información insuficiente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/5.jpeg)
 
 
 ## Ejercicio 7
@@ -765,7 +765,7 @@ El sistema administra:
 | - | Información insuficiente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/6.jpeg)
 
 
 ## Ejercicio 8
@@ -967,4 +967,4 @@ El sistema administra:
 | - | Información insuficiente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional]()
+![Diagrama relacional](../image/7.jpeg)
