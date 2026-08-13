@@ -39,7 +39,6 @@ CREATE TABLE materia (
 );
 GO
 
-
 CREATE TABLE inscribe (
     id_materia INT NOT NULL
     CONSTRAINT fk_inscribe_materia

@@ -55,6 +55,5 @@ VALUES
 ('2026-09-03', 'O-', 5);
 GO
 ```
-
 ## Diagrama 1 Hospital
 ![Diagrama 1-Hospital](/image/ConstruccionBD/01_hospital_imagen.jpeg)

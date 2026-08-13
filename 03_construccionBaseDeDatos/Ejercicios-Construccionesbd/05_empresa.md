@@ -5,7 +5,6 @@ GO
 USE EmpresaDB;
 GO
 
-
 CREATE TABLE employee (
     ssn VARCHAR(15) NOT NULL
     CONSTRAINT pk_employee

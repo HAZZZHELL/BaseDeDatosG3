@@ -190,7 +190,6 @@ go
 	   REFERENCES producto (prducto_id, fabricante_id)
 );
 GO
-
 ```
 
 ## Diagrama

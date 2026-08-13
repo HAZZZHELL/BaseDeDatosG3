@@ -254,6 +254,5 @@ VALUES
 GO
 
 ```
-
 ## Diagrama 9 Ventasbd
 ![Diagrama 9-Ventasbd](/image/ConstruccionBD/09_ventas_imagen.jpeg)

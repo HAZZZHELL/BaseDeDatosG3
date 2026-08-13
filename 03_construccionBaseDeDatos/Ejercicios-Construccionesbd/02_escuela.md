@@ -22,7 +22,6 @@ CREATE TABLE profesor (
 );
 GO
 
-
 CREATE TABLE curso (
     num_curso INT IDENTITY(1,1) NOT NULL
     CONSTRAINT pk_curso

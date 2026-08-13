@@ -289,6 +289,5 @@ VALUES
 ('Andrea López', 105, '2010-12-25', 'Hija');
 GO
 ```
-
 ## Diagrama 7 UniversidadDB
 ![Diagrama 7-UniversidadDB](/image/ConstruccionBD/07_universidad_imagen.jpeg)

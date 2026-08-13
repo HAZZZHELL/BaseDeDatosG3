@@ -5,7 +5,6 @@ GO
 USE EmpresaProyectosDB;
 GO
 
-
 CREATE TABLE department (
     number INT IDENTITY(1,1) NOT NULL
     CONSTRAINT pk_department

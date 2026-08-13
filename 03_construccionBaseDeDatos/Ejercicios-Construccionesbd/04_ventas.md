@@ -19,7 +19,6 @@ CREATE TABLE cliente (
 );
 GO
 
-
 CREATE TABLE producto (
     id_producto INT IDENTITY(1,1) NOT NULL
     CONSTRAINT pk_producto

@@ -20,7 +20,7 @@ Un hospital registra información de sus pacientes.
 - No puede existir un paciente sin expediente
 
 ### Solución del ejercicio
-![Diagrama 1]()
+![Diagrama 1](/image/diagramas%20conceptual/1.png)
 
 
 ## Ejercicio 2
@@ -52,7 +52,7 @@ Una universidad administra profesores y cursos
 - Determinar la participación 
 
 ### Solución del ejercicio
-![Diagrama 2]()
+![Diagrama 2](/image/diagramas%20conceptual/2.png)
 
 
 ## Ejercicio 3
@@ -80,7 +80,7 @@ Una escuela administra alumnos y materias
 Nota: La relación se debe llamar **INSCRIBE**
 
 ### Solución del ejercicio
-![Diagrama 3]()
+![Diagrama 3](/image/diagramas%20conceptual/3.png)
 
 
 ## Ejercicio 4
@@ -110,12 +110,12 @@ Una empresa de dedica a la venta de productos al por mayor, y necesita registrar
 9... El detalle del pedido almacena cantidad vendida y precio de venta
 
 ### Solución del ejercicio
-![Diagrama 4]()
+![Diagrama 4](/image/diagramas%20conceptual/4.png)
 
 ## Ejercicio 5
 ### Solución del ejercicio
-![Diagrama 5]()
+![Diagrama 5](/image/diagramas%20conceptual/5.png)
 
 ## Ejercicio 6
 ### Solución del ejercicio
-![Diagrama 6]()
+![Diagrama 6](/image/diagramas%20conceptual/6.pn)
