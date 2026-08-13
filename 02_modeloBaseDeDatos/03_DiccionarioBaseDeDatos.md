@@ -94,7 +94,7 @@ Permite controlar la oferta educativa y la inscripción de los estudiantes
 | RN-03 | Una carrera puede tener muchas materias |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/1.png)
+![Diagrama relacional](/image/diagramas_relacionales/1.png)
 
 
 ## Ejercicio 2
@@ -173,7 +173,7 @@ El sistema administra:
 | RN-04 | No puede existir un paciente sin expediente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/2.png)
+![Diagrama relacional](/image/diagramas_relacionales/2.png)
 
 
 ## Ejercicio 3
@@ -267,7 +267,7 @@ por un profesor |
 | RN-04 | Todo curso debe estar asignado a un profesor |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/3.png)
+![Diagrama relacional](/image/diagramas_relacionales/3.png)
 
 
 ## Ejercicio 4
@@ -361,7 +361,7 @@ El sistema administra:
 | RN-05 | De cada inscripción se desea almacenar la fecha de inscripción y la calificación final |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/4.png)
+![Diagrama relacional](/image/diagramas_relacionales/4.png)
 
 
 ## Ejercicio 5
@@ -475,7 +475,7 @@ El sistema administra:
 | RN-09 | El detalle del pedido almacena cantidad vendida y precio de venta |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/5.png)
+![Diagrama relacional](/image/diagramas_relacionales/5.png)
 
 
 ## Ejercicio 6
@@ -620,7 +620,7 @@ El sistema administra:
 | - | Información insuficiente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/6.png)
+![Diagrama relacional](/image/diagramas_relacionales/6.png)
 
 
 ## Ejercicio 7
@@ -765,7 +765,7 @@ El sistema administra:
 | - | Información insuficiente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/7.png)
+![Diagrama relacional](/image/diagramas_relacionales/7.png)
 
 
 ## Ejercicio 8
@@ -967,4 +967,4 @@ El sistema administra:
 | - | Información insuficiente |
 
 ### 9. Diagrama relacional
-![Diagrama relacional](/image/diagramas%20relacionales/7.png)
+![Diagrama relacional](/image/diagramas_relacionales/7.png)
